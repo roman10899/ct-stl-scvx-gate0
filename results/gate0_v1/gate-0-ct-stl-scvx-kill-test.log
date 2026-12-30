@@ -1,0 +1,116 @@
+[{"stream_name":"stdout","time":4.097546087,"data":"[setup] Attempting to install qoco...\n"}
+,{"stream_name":"stdout","time":9.526020368,"data":"[setup] Probing openscvx install (non-fatal)...\n"}
+,{"stream_name":"stdout","time":39.026519288,"data":"=== Gate-0 CT-STL-SCvx Kill-Test (0% NN Training) ===\n"}
+,{"stream_name":"stdout","time":39.026593858,"data":"OS: Linux 6.18.67+ (x86_64) | Python: 3.13.18\n"}
+,{"stream_name":"stdout","time":39.026597888,"data":"CPU: AMD EPYC 7B12 (4 cores) | RAM: 31.35 GB\n"}
+,{"stream_name":"stdout","time":39.026600308,"data":"Primary solver: qoco (fallback: clarabel) | Dual warm-start: False\n"}
+,{"stream_name":"stdout","time":39.026602888,"data":"Packages: {\"qoco_pip_ok\": true, \"openscvx_pip_ok\": true, \"numpy_version\": \"2.1.3\", \"scipy_version\": \"1.16.3\", \"qoco_version\": \"0.3.2\", \"clarabel_version\": \"0.11.1\", \"cvxpy_version\": \"1.10.0\", \"openscvx_version\": \"0.5.2\"}\n"}
+,{"stream_name":"stdout","time":39.026608248,"data":"CVXPY cross-check: {\"direct_ok\": true, \"direct_obj\": 2.2915476607022334, \"direct_iters\": 6, \"direct_status\": \"QOCO_SOLVED\", \"cvxpy_match\": null, \"cvxpy_note\": \"The solver QOCO is not installed.\"}\n"}
+,{"stream_name":"stdout","time":39.026611108,"data":"\n"}
+,{"stream_name":"stdout","time":39.026613288,"data":"[Scenario A] Generating offline references for 200 6-DoF PDG problems (workers=4)...\n"}
+,{"stream_name":"stdout","time":292.936040228,"data":"[Scenario A] Offline ref solved 0/200 (0.00%) in 253.9s\n"}
+,{"stream_name":"stdout","time":292.937152248,"data":"\n"}
+,{"stream_name":"stdout","time":292.937166578,"data":"=== Scenario A: 6-DoF PDG (ref 0/200 = 0.0%) ===\n"}
+,{"stream_name":"stdout","time":292.937172018,"data":"Variant               Conv %   Med ms   p95 ms   p99 ms  Med It  FuelGap%  CTViol%   MaxCTViol\n"}
+,{"stream_name":"stdout","time":292.937177048,"data":"----------------------------------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":292.937182018,"data":"V0 (seq)                0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937186048,"data":"V0 (par-4)              0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937190438,"data":"V0 (par-4 all)          0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937194578,"data":"V1@5%                   0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937199488,"data":"V1@15%                  0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937204448,"data":"V1@30%                  0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937209728,"data":"V2@15%                  0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937214608,"data":"V3@15%                  0.00      0.0      0.0      0.0     0.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":292.937222758,"data":"[Scenario A] OOD detected: 0/0 | OOD recovered: 0/0 | Saved -\u003e /kaggle/working/gate0_results.json\n"}
+,{"stream_name":"stdout","time":292.937227968,"data":"\n"}
+,{"stream_name":"stdout","time":292.937232058,"data":"[Scenario B] Generating offline references for 100 6-DoF Swarm problems (workers=4)...\n"}
+,{"stream_name":"stdout","time":420.103891284,"data":"[Scenario B] Offline ref solved 21/100 (21.00%) M={4: 39, 5: 32, 6: 29} in 127.2s\n"}
+,{"stream_name":"stdout","time":617.339595793,"data":"[Scenario B] Evaluated 15/21 problems (324.4s elapsed)\n"}
+,{"stream_name":"stdout","time":695.744207601,"data":"[Scenario B] Evaluated 21/21 problems (402.8s elapsed)\n"}
+,{"stream_name":"stdout","time":695.77238411,"data":"\n"}
+,{"stream_name":"stdout","time":695.77243122,"data":"=== Scenario B: 6-DoF Swarm M in {4,5,6} (ref 21/100 = 21.0%) ===\n"}
+,{"stream_name":"stdout","time":695.77243646,"data":"Variant               Conv %   Med ms   p95 ms   p99 ms  Med It  FuelGap%  CTViol%   MaxCTViol\n"}
+,{"stream_name":"stdout","time":695.772439831,"data":"----------------------------------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":695.77244276,"data":"V0 (seq)              100.00   1828.1   5661.3   5997.8     7.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.77244574,"data":"V0 (par-4)            100.00   2505.9   3107.7   3131.1     7.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.772448551,"data":"V0 (par-4 all)        100.00   3151.2   4723.8   4847.5     7.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.77245136,"data":"V1@5%                 100.00    437.9   1612.7   2584.7     2.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.7724542,"data":"V1@15%                 80.95    695.1   4620.9   4688.3     4.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.772457011,"data":"V1@30%                 76.19   1192.0   3834.7   4509.7     5.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.772460271,"data":"V2@15%                100.00    965.6   1683.0   1711.8     5.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.77246312,"data":"V3@15%                100.00    892.8   2418.3   3645.7     3.0     +0.00     0.00    0.00e+00\n"}
+,{"stream_name":"stdout","time":695.77246596,"data":"[Scenario B] OOD detected: 0/2 | OOD recovered: 2/2 | Saved -\u003e /kaggle/working/gate0_results.json\n"}
+,{"stream_name":"stdout","time":695.77246939,"data":"\n"}
+,{"stream_name":"stdout","time":695.77247209,"data":"================ AUTOMATIC VERDICT ================\n"}
+,{"stream_name":"stdout","time":695.7724749,"data":"SCENARIO A: NON-TRIVIAL\n"}
+,{"stream_name":"stdout","time":695.77247762,"data":"Against V0 (par-4, strongest classical): VERDICT: NO-GO\n"}
+,{"stream_name":"stdout","time":695.77248041,"data":"Against V0 (seq, 1 thread):              VERDICT: FULL GO\n"}
+,{"stream_name":"stdout","time":695.77248345,"data":"Diagnostics: {\n"}
+,{"stream_name":"stdout","time":695.77248618,"data":"  \"scenario_a_flag\": \"SCENARIO A: NON-TRIVIAL\",\n"}
+,{"stream_name":"stdout","time":695.77248919,"data":"  \"scenario_a_check_par4\": {\n"}
+,{"stream_name":"stdout","time":695.77249212,"data":"    \"v0_key\": \"V0 (par-4)\",\n"}
+,{"stream_name":"stdout","time":695.7724951,"data":"    \"v0_struggles\": true,\n"}
+,{"stream_name":"stdout","time":695.77249794,"data":"    \"v3_vs_v1_speedup\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77250073,"data":"    \"v2_vs_v1_speedup\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77250348,"data":"    \"v3_vs_v1_conv_pp\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77250623,"data":"    \"v2_vs_v1_conv_pp\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77250897,"data":"    \"v1_vs_v0_speedup\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77251172,"data":"    \"beats_v1\": false,\n"}
+,{"stream_name":"stdout","time":695.77251458,"data":"    \"ct_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.77251743,"data":"    \"p99_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.77252022,"data":"    \"full_go\": false,\n"}
+,{"stream_name":"stdout","time":695.77253427,"data":"    \"pivot\": false\n"}
+,{"stream_name":"stdout","time":695.772536341,"data":"  },\n"}
+,{"stream_name":"stdout","time":695.772538221,"data":"  \"scenario_a_check_seq\": {\n"}
+,{"stream_name":"stdout","time":695.77254017,"data":"    \"v0_key\": \"V0 (seq)\",\n"}
+,{"stream_name":"stdout","time":695.77254213,"data":"    \"v0_struggles\": true,\n"}
+,{"stream_name":"stdout","time":695.772544061,"data":"    \"v3_vs_v1_speedup\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.772545961,"data":"    \"v2_vs_v1_speedup\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.772547861,"data":"    \"v3_vs_v1_conv_pp\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77254977,"data":"    \"v2_vs_v1_conv_pp\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.77255169,"data":"    \"v1_vs_v0_speedup\": 0.0,\n"}
+,{"stream_name":"stdout","time":695.772553601,"data":"    \"beats_v1\": false,\n"}
+,{"stream_name":"stdout","time":695.772555521,"data":"    \"ct_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.77255741,"data":"    \"p99_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.772559341,"data":"    \"full_go\": false,\n"}
+,{"stream_name":"stdout","time":695.77256127,"data":"    \"pivot\": false\n"}
+,{"stream_name":"stdout","time":695.772563181,"data":"  },\n"}
+,{"stream_name":"stdout","time":695.77256651,"data":"  \"scenario_b_check_par4\": {\n"}
+,{"stream_name":"stdout","time":695.77256847,"data":"    \"v0_key\": \"V0 (par-4)\",\n"}
+,{"stream_name":"stdout","time":695.77257045,"data":"    \"v0_struggles\": true,\n"}
+,{"stream_name":"stdout","time":695.77257237,"data":"    \"v3_vs_v1_speedup\": 0.779,\n"}
+,{"stream_name":"stdout","time":695.772574341,"data":"    \"v2_vs_v1_speedup\": 0.72,\n"}
+,{"stream_name":"stdout","time":695.77257624,"data":"    \"v3_vs_v1_conv_pp\": 19.05,\n"}
+,{"stream_name":"stdout","time":695.77257842,"data":"    \"v2_vs_v1_conv_pp\": 19.05,\n"}
+,{"stream_name":"stdout","time":695.77258034,"data":"    \"v1_vs_v0_speedup\": 3.605,\n"}
+,{"stream_name":"stdout","time":695.77258229,"data":"    \"beats_v1\": true,\n"}
+,{"stream_name":"stdout","time":695.77258422,"data":"    \"ct_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.77258626,"data":"    \"p99_ok\": false,\n"}
+,{"stream_name":"stdout","time":695.7725882,"data":"    \"full_go\": false,\n"}
+,{"stream_name":"stdout","time":695.7725901,"data":"    \"pivot\": false\n"}
+,{"stream_name":"stdout","time":695.77259201,"data":"  },\n"}
+,{"stream_name":"stdout","time":695.77259381,"data":"  \"scenario_b_check_seq\": {\n"}
+,{"stream_name":"stdout","time":695.77259572,"data":"    \"v0_key\": \"V0 (seq)\",\n"}
+,{"stream_name":"stdout","time":695.77259767,"data":"    \"v0_struggles\": true,\n"}
+,{"stream_name":"stdout","time":695.7725996,"data":"    \"v3_vs_v1_speedup\": 0.779,\n"}
+,{"stream_name":"stdout","time":695.7726015,"data":"    \"v2_vs_v1_speedup\": 0.72,\n"}
+,{"stream_name":"stdout","time":695.77260342,"data":"    \"v3_vs_v1_conv_pp\": 19.05,\n"}
+,{"stream_name":"stdout","time":695.77260532,"data":"    \"v2_vs_v1_conv_pp\": 19.05,\n"}
+,{"stream_name":"stdout","time":695.77260724,"data":"    \"v1_vs_v0_speedup\": 2.63,\n"}
+,{"stream_name":"stdout","time":695.77260916,"data":"    \"beats_v1\": true,\n"}
+,{"stream_name":"stdout","time":695.77261105,"data":"    \"ct_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.77261295,"data":"    \"p99_ok\": true,\n"}
+,{"stream_name":"stdout","time":695.77261568,"data":"    \"full_go\": true,\n"}
+,{"stream_name":"stdout","time":695.7726211,"data":"    \"pivot\": false\n"}
+,{"stream_name":"stdout","time":695.77262307,"data":"  },\n"}
+,{"stream_name":"stdout","time":695.77262492,"data":"  \"final_verdict_vs_par4\": \"VERDICT: NO-GO\",\n"}
+,{"stream_name":"stdout","time":695.77262691,"data":"  \"final_verdict_vs_seq\": \"VERDICT: FULL GO\"\n"}
+,{"stream_name":"stdout","time":695.77262889,"data":"}\n"}
+,{"stream_name":"stdout","time":695.77263074,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":698.497204077,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":698.497262297,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":698.840980157,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":698.841035476,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":699.988874001,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":701.925647722,"data":"[NbConvertApp] Writing 1063560 bytes to __results__.html\n"}
+]

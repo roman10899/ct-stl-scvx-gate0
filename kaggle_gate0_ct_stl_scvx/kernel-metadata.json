@@ -1,0 +1,14 @@
+{
+  "id": "romanbenzler/gate-0-ct-stl-scvx-kill-test",
+  "title": "Gate-0 CT-STL-SCvx Kill-Test",
+  "code_file": "gate0_ct_stl_scvx_killtest.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

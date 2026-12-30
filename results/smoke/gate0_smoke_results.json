@@ -1,0 +1,331 @@
+{
+  "system": {
+    "os": "Windows 11 (AMD64)",
+    "python": "3.12.16",
+    "cpu_model": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_count": 16,
+    "ram_gb": 15.25,
+    "primary_solver": "qoco",
+    "fallback_solver": "clarabel",
+    "dual_warm_start": false,
+    "blas_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "packages": {
+      "qoco_pip_ok": true,
+      "openscvx_pip_ok": false,
+      "numpy_version": "2.6.0",
+      "scipy_version": "1.18.1",
+      "qoco_version": "0.3.2",
+      "clarabel_version": "0.11.1",
+      "cvxpy_version": null,
+      "openscvx_version": null
+    },
+    "is_kaggle": false
+  },
+  "cvxpy_crosscheck": {
+    "direct_ok": true,
+    "direct_obj": 2.2915476607022334,
+    "direct_iters": 6,
+    "direct_status": "QOCO_SOLVED",
+    "cvxpy_match": null,
+    "cvxpy_note": "No module named 'cvxpy'"
+  },
+  "config": {
+    "smoke": true,
+    "n_a": 2,
+    "n_b": 2,
+    "workers": 1,
+    "A_N": 25,
+    "B_N": 21,
+    "A_CT_MARGIN": 0.008,
+    "B_CT_MARGIN": 0.008,
+    "dop853_rtol": 1e-09,
+    "dop853_atol": 1e-11,
+    "dop853_min_points": 2001
+  },
+  "scenario_a": {
+    "n_problems": 2,
+    "n_ref_solved": 2,
+    "ref_solved_pct": 100.0,
+    "n_boundary_cross": 0,
+    "n_ood": 0,
+    "ood_detected": 0,
+    "ood_recovered": 0,
+    "total_wall_s": 44.6,
+    "summary": {
+      "V0 (seq)": {
+        "n": 2,
+        "n_conv": 2,
+        "conv_pct": 100.0,
+        "med_ms": 3197.71,
+        "p95_ms": 3301.44,
+        "p99_ms": 3310.66,
+        "med_iters": 30.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V0 (par-4)": {
+        "n": 2,
+        "n_conv": 2,
+        "conv_pct": 100.0,
+        "med_ms": 3197.71,
+        "p95_ms": 3301.44,
+        "p99_ms": 3310.66,
+        "med_iters": 30.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V0 (par-4 all)": {
+        "n": 2,
+        "n_conv": 2,
+        "conv_pct": 100.0,
+        "med_ms": 3197.71,
+        "p95_ms": 3301.44,
+        "p99_ms": 3310.66,
+        "med_iters": 30.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V1@5%": {
+        "n": 2,
+        "n_conv": 2,
+        "conv_pct": 100.0,
+        "med_ms": 2184.69,
+        "p95_ms": 2333.05,
+        "p99_ms": 2346.24,
+        "med_iters": 28.0,
+        "fuel_gap_pct": -0.23,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V1@15%": {
+        "n": 2,
+        "n_conv": 1,
+        "conv_pct": 50.0,
+        "med_ms": 2058.92,
+        "p95_ms": 2216.69,
+        "p99_ms": 2230.72,
+        "med_iters": 27.5,
+        "fuel_gap_pct": -0.15,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V1@30%": {
+        "n": 2,
+        "n_conv": 1,
+        "conv_pct": 50.0,
+        "med_ms": 2057.37,
+        "p95_ms": 2066.05,
+        "p99_ms": 2066.83,
+        "med_iters": 29.5,
+        "fuel_gap_pct": 2.41,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V2@15%": {
+        "n": 2,
+        "n_conv": 1,
+        "conv_pct": 50.0,
+        "med_ms": 1998.47,
+        "p95_ms": 2045.44,
+        "p99_ms": 2049.61,
+        "med_iters": 28.5,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V3@15%": {
+        "n": 2,
+        "n_conv": 1,
+        "conv_pct": 50.0,
+        "med_ms": 3461.9,
+        "p95_ms": 4164.49,
+        "p99_ms": 4226.95,
+        "med_iters": 42.5,
+        "fuel_gap_pct": -0.15,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      }
+    }
+  },
+  "scenario_b": {
+    "n_problems": 2,
+    "n_ref_solved": 1,
+    "ref_solved_pct": 50.0,
+    "fleet_sizes": {
+      "4": 1,
+      "5": 1,
+      "6": 0
+    },
+    "n_boundary_cross": 0,
+    "n_ood": 0,
+    "ood_detected": 0,
+    "ood_recovered": 0,
+    "total_wall_s": 20.9,
+    "summary": {
+      "V0 (seq)": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 1570.67,
+        "p95_ms": 1570.67,
+        "p99_ms": 1570.67,
+        "med_iters": 7.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V0 (par-4)": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 1570.67,
+        "p95_ms": 1570.67,
+        "p99_ms": 1570.67,
+        "med_iters": 7.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V0 (par-4 all)": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 1570.67,
+        "p95_ms": 1570.67,
+        "p99_ms": 1570.67,
+        "med_iters": 7.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V1@5%": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 551.05,
+        "p95_ms": 551.05,
+        "p99_ms": 551.05,
+        "med_iters": 3.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V1@15%": {
+        "n": 1,
+        "n_conv": 0,
+        "conv_pct": 0.0,
+        "med_ms": 4410.34,
+        "p95_ms": 4410.34,
+        "p99_ms": 4410.34,
+        "med_iters": 22.0,
+        "fuel_gap_pct": NaN,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V1@30%": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 872.18,
+        "p95_ms": 872.18,
+        "p99_ms": 872.18,
+        "med_iters": 5.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V2@15%": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 1054.14,
+        "p95_ms": 1054.14,
+        "p99_ms": 1054.14,
+        "med_iters": 6.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      },
+      "V3@15%": {
+        "n": 1,
+        "n_conv": 1,
+        "conv_pct": 100.0,
+        "med_ms": 1359.94,
+        "p95_ms": 1359.94,
+        "p99_ms": 1359.94,
+        "med_iters": 6.0,
+        "fuel_gap_pct": 0.0,
+        "ct_viol_pct": 0.0,
+        "max_ct_viol": 0.0
+      }
+    }
+  },
+  "verdict": {
+    "scenario_a_flag": "SCENARIO A: NON-TRIVIAL",
+    "scenario_a_check_par4": {
+      "v0_key": "V0 (par-4)",
+      "v0_struggles": true,
+      "v3_vs_v1_speedup": 0.595,
+      "v2_vs_v1_speedup": 1.03,
+      "v3_vs_v1_conv_pp": 0.0,
+      "v2_vs_v1_conv_pp": 0.0,
+      "v1_vs_v0_speedup": 1.553,
+      "beats_v1": false,
+      "ct_ok": true,
+      "p99_ok": false,
+      "full_go": false,
+      "pivot": false
+    },
+    "scenario_a_check_seq": {
+      "v0_key": "V0 (seq)",
+      "v0_struggles": true,
+      "v3_vs_v1_speedup": 0.595,
+      "v2_vs_v1_speedup": 1.03,
+      "v3_vs_v1_conv_pp": 0.0,
+      "v2_vs_v1_conv_pp": 0.0,
+      "v1_vs_v0_speedup": 1.553,
+      "beats_v1": false,
+      "ct_ok": true,
+      "p99_ok": false,
+      "full_go": false,
+      "pivot": false
+    },
+    "scenario_b_check_par4": {
+      "v0_key": "V0 (par-4)",
+      "v0_struggles": true,
+      "v3_vs_v1_speedup": 3.243,
+      "v2_vs_v1_speedup": 4.184,
+      "v3_vs_v1_conv_pp": 100.0,
+      "v2_vs_v1_conv_pp": 100.0,
+      "v1_vs_v0_speedup": 0.356,
+      "beats_v1": true,
+      "ct_ok": true,
+      "p99_ok": true,
+      "full_go": true,
+      "pivot": false
+    },
+    "scenario_b_check_seq": {
+      "v0_key": "V0 (seq)",
+      "v0_struggles": true,
+      "v3_vs_v1_speedup": 3.243,
+      "v2_vs_v1_speedup": 4.184,
+      "v3_vs_v1_conv_pp": 100.0,
+      "v2_vs_v1_conv_pp": 100.0,
+      "v1_vs_v0_speedup": 0.356,
+      "beats_v1": true,
+      "ct_ok": true,
+      "p99_ok": true,
+      "full_go": true,
+      "pivot": false
+    },
+    "final_verdict_vs_par4": "VERDICT: FULL GO",
+    "final_verdict_vs_seq": "VERDICT: FULL GO"
+  }
+}
