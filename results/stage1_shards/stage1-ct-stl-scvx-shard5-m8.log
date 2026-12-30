@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":10.294995535,"data":"=== Stage-1 Dataset Shard: shard_5_m8 (workers=4, smoke=False) ===\n"}
+,{"stream_name":"stdout","time":10.295050281,"data":"OS: Linux 6.18.67+ (x86_64) | CPU: Intel(R) Xeon(R) CPU @ 2.20GHz (4c) | RAM: 31.35 GB | Solver: qoco\n"}
+,{"stream_name":"stdout","time":10.295056588,"data":"Tasks: [('test_ood_m8', 8, 100, True)] | B_CT_MARGIN=0.02 | dual_warm_start=False\n"}
+,{"stream_name":"stdout","time":10.295060426,"data":"\n"}
+,{"stream_name":"stdout","time":10.295063657,"data":"[test_ood_m8 M=8] target=100, seeds=400000..449999, is_test=True\n"}
+,{"stream_name":"stdout","time":261.90744802,"data":"  [test_ood_m8 M=8] 15/100 (att=16, sr=93.8%) elapsed=251.6s ETA=1426s y_hom={'-1': 1, '0': 4, '1': 4, '2': 5, '3': 1} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":487.806815325,"data":"  [test_ood_m8 M=8] 26/100 (att=32, sr=81.2%) elapsed=477.5s ETA=1359s y_hom={'-1': 1, '0': 9, '1': 5, '2': 8, '3': 3} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":702.047270075,"data":"  [test_ood_m8 M=8] 37/100 (att=48, sr=77.1%) elapsed=691.8s ETA=1178s y_hom={'-1': 1, '0': 12, '1': 11, '2': 9, '3': 4} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":998.604294373,"data":"  [test_ood_m8 M=8] 49/100 (att=64, sr=76.6%) elapsed=988.3s ETA=1029s y_hom={'-1': 3, '0': 16, '1': 14, '2': 11, '3': 5} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":1209.425220843,"data":"  [test_ood_m8 M=8] 62/100 (att=80, sr=77.5%) elapsed=1199.1s ETA=735s y_hom={'-1': 4, '0': 21, '1': 19, '2': 13, '3': 5} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":1209.476367964,"data":"  -\u003e Checkpoint saved (62 total) -\u003e /kaggle/working/shard_5_m8.npz\n"}
+,{"stream_name":"stdout","time":1436.850437275,"data":"  [test_ood_m8 M=8] 73/100 (att=96, sr=76.0%) elapsed=1426.6s ETA=528s y_hom={'-1': 4, '0': 23, '1': 23, '2': 16, '3': 7} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":1658.670558987,"data":"  [test_ood_m8 M=8] 85/100 (att=112, sr=75.9%) elapsed=1648.4s ETA=291s y_hom={'-1': 4, '0': 29, '1': 26, '2': 16, '3': 10} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":1892.181354764,"data":"  [test_ood_m8 M=8] 97/100 (att=128, sr=75.8%) elapsed=1881.9s ETA=58s y_hom={'-1': 4, '0': 35, '1': 28, '2': 20, '3': 10} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":1962.330610705,"data":"  [test_ood_m8 M=8] 100/100 (att=132, sr=76.5%) elapsed=1952.0s ETA=0s y_hom={'-1': 4, '0': 35, '1': 28, '2': 21, '3': 12} maxCT=9.00e-05\n"}
+,{"stream_name":"stdout","time":1962.418804871,"data":"\n"}
+,{"stream_name":"stdout","time":1962.418835798,"data":"=== DONE shard_5_m8: 100 records in 1952.1s -\u003e /kaggle/working/shard_5_m8.npz ===\n"}
+,{"stream_name":"stderr","time":1965.895375217,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1965.895411256,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1966.357294699,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1966.357325915,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1967.821769531,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1969.919959781,"data":"[NbConvertApp] Writing 788695 bytes to __results__.html\n"}
+]

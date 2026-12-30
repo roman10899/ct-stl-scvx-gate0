@@ -1,0 +1,20 @@
+{
+    "competition_sources":  [
+
+                            ],
+    "id":  "romanbenzler/stage1-ct-stl-scvx-shard5-m8",
+    "enable_gpu":  false,
+    "kernel_type":  "script",
+    "kernel_sources":  [
+
+                       ],
+    "dataset_sources":  [
+
+                        ],
+    "enable_tpu":  false,
+    "is_private":  true,
+    "enable_internet":  true,
+    "language":  "python",
+    "title":  "Stage1 CT-STL-SCvx Shard5 M8",
+    "code_file":  "shard_5_m8.py"
+}

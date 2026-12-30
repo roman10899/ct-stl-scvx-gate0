@@ -1,0 +1,66 @@
+[{"stream_name":"stdout","time":9.101217675,"data":"=== Stage-1 Dataset Shard: shard_4_tests (workers=4, smoke=False) ===\n"}
+,{"stream_name":"stdout","time":9.101277405,"data":"OS: Linux 6.18.67+ (x86_64) | CPU: Intel(R) Xeon(R) CPU @ 2.20GHz (4c) | RAM: 31.35 GB | Solver: qoco\n"}
+,{"stream_name":"stdout","time":9.101284426,"data":"Tasks: [('test_id', 4, 100, True), ('test_id', 5, 100, True), ('test_id', 6, 100, True), ('test_ood_shift', 0, 100, True)] | B_CT_MARGIN=0.02 | dual_warm_start=False\n"}
+,{"stream_name":"stdout","time":9.101288688,"data":"\n"}
+,{"stream_name":"stdout","time":9.1012921,"data":"[test_id M=4] target=100, seeds=300000..333332, is_test=True\n"}
+,{"stream_name":"stdout","time":90.475548089,"data":"  [test_id M=4] 14/100 (att=16, sr=87.5%) elapsed=81.4s ETA=500s y_hom={'-1': 0, '0': 5, '1': 5, '2': 3, '3': 1} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":185.582478711,"data":"  [test_id M=4] 27/100 (att=32, sr=84.4%) elapsed=176.5s ETA=477s y_hom={'-1': 1, '0': 15, '1': 6, '2': 4, '3': 1} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":286.110312277,"data":"  [test_id M=4] 38/100 (att=48, sr=79.2%) elapsed=277.0s ETA=452s y_hom={'-1': 1, '0': 21, '1': 7, '2': 5, '3': 4} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":387.213098827,"data":"  [test_id M=4] 51/100 (att=64, sr=79.7%) elapsed=378.1s ETA=363s y_hom={'-1': 1, '0': 27, '1': 11, '2': 5, '3': 7} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":387.236854392,"data":"  -\u003e Checkpoint saved (51 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":482.193347939,"data":"  [test_id M=4] 64/100 (att=80, sr=80.0%) elapsed=473.1s ETA=266s y_hom={'-1': 1, '0': 32, '1': 16, '2': 8, '3': 7} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":584.855356664,"data":"  [test_id M=4] 79/100 (att=96, sr=82.3%) elapsed=575.8s ETA=153s y_hom={'-1': 1, '0': 41, '1': 17, '2': 11, '3': 9} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":653.577286153,"data":"  [test_id M=4] 93/100 (att=112, sr=83.0%) elapsed=644.5s ETA=49s y_hom={'-1': 1, '0': 51, '1': 20, '2': 12, '3': 9} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":709.11074012,"data":"  [test_id M=4] 100/100 (att=121, sr=82.6%) elapsed=700.0s ETA=0s y_hom={'-1': 2, '0': 54, '1': 20, '2': 14, '3': 10} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":709.162125443,"data":"\n"}
+,{"stream_name":"stdout","time":709.16215469,"data":"[test_id M=5] target=100, seeds=333333..366665, is_test=True\n"}
+,{"stream_name":"stdout","time":817.254754849,"data":"  [test_id M=5] 10/100 (att=16, sr=62.5%) elapsed=108.1s ETA=973s y_hom={'-1': 0, '0': 6, '1': 3, '2': 1, '3': 0} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":817.301473168,"data":"  -\u003e Checkpoint saved (110 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":914.639122808,"data":"  [test_id M=5] 24/100 (att=32, sr=75.0%) elapsed=205.5s ETA=651s y_hom={'-1': 1, '0': 12, '1': 8, '2': 2, '3': 1} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1016.58386313,"data":"  [test_id M=5] 39/100 (att=48, sr=81.2%) elapsed=307.4s ETA=481s y_hom={'-1': 1, '0': 23, '1': 10, '2': 4, '3': 1} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1143.525311243,"data":"  [test_id M=5] 50/100 (att=64, sr=78.1%) elapsed=434.4s ETA=434s y_hom={'-1': 1, '0': 25, '1': 16, '2': 6, '3': 2} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1252.154038993,"data":"  [test_id M=5] 63/100 (att=80, sr=78.8%) elapsed=543.0s ETA=319s y_hom={'-1': 1, '0': 30, '1': 21, '2': 7, '3': 4} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1252.223482765,"data":"  -\u003e Checkpoint saved (163 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":1377.834460693,"data":"  [test_id M=5] 77/100 (att=96, sr=80.2%) elapsed=668.7s ETA=200s y_hom={'-1': 1, '0': 37, '1': 26, '2': 8, '3': 5} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1503.639775637,"data":"  [test_id M=5] 87/100 (att=112, sr=77.7%) elapsed=794.5s ETA=119s y_hom={'-1': 1, '0': 44, '1': 27, '2': 9, '3': 6} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1629.17632663,"data":"  [test_id M=5] 98/100 (att=128, sr=76.6%) elapsed=920.0s ETA=19s y_hom={'-1': 1, '0': 49, '1': 31, '2': 10, '3': 7} maxCT=6.47e-05\n"}
+,{"stream_name":"stdout","time":1658.365676549,"data":"  [test_id M=5] 100/100 (att=132, sr=76.5%) elapsed=949.2s ETA=0s y_hom={'-1': 1, '0': 49, '1': 31, '2': 10, '3': 9} maxCT=6.47e-05\n"}
+,{"stream_name":"stdout","time":1658.467498599,"data":"\n"}
+,{"stream_name":"stdout","time":1658.46753231,"data":"[test_id M=6] target=100, seeds=366666..399999, is_test=True\n"}
+,{"stream_name":"stdout","time":1785.254361568,"data":"  [test_id M=6] 12/100 (att=16, sr=75.0%) elapsed=126.8s ETA=930s y_hom={'-1': 0, '0': 2, '1': 5, '2': 1, '3': 4} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":1785.347552131,"data":"  -\u003e Checkpoint saved (212 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":1962.131768554,"data":"  [test_id M=6] 25/100 (att=32, sr=78.1%) elapsed=303.7s ETA=911s y_hom={'-1': 1, '0': 4, '1': 10, '2': 4, '3': 6} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2110.63474162,"data":"  [test_id M=6] 40/100 (att=48, sr=83.3%) elapsed=452.2s ETA=678s y_hom={'-1': 2, '0': 12, '1': 14, '2': 4, '3': 8} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2226.54718417,"data":"  [test_id M=6] 49/100 (att=64, sr=76.6%) elapsed=568.1s ETA=591s y_hom={'-1': 2, '0': 16, '1': 16, '2': 5, '3': 10} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2393.061846281,"data":"  [test_id M=6] 59/100 (att=80, sr=73.8%) elapsed=734.6s ETA=510s y_hom={'-1': 3, '0': 20, '1': 19, '2': 6, '3': 11} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2519.601809842,"data":"  [test_id M=6] 72/100 (att=96, sr=75.0%) elapsed=861.1s ETA=335s y_hom={'-1': 3, '0': 25, '1': 23, '2': 8, '3': 13} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2519.725176185,"data":"  -\u003e Checkpoint saved (272 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":2661.151057035,"data":"  [test_id M=6] 85/100 (att=112, sr=75.9%) elapsed=1002.7s ETA=177s y_hom={'-1': 4, '0': 33, '1': 25, '2': 8, '3': 15} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2793.690118842,"data":"  [test_id M=6] 97/100 (att=128, sr=75.8%) elapsed=1135.2s ETA=35s y_hom={'-1': 6, '0': 38, '1': 27, '2': 9, '3': 17} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2842.819720094,"data":"  [test_id M=6] 99/100 (att=132, sr=75.0%) elapsed=1184.4s ETA=12s y_hom={'-1': 6, '0': 38, '1': 27, '2': 9, '3': 19} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2876.841566989,"data":"  [test_id M=6] 100/100 (att=136, sr=74.3%) elapsed=1218.4s ETA=0s y_hom={'-1': 6, '0': 38, '1': 27, '2': 9, '3': 20} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2876.99056697,"data":"\n"}
+,{"stream_name":"stdout","time":2876.990602005,"data":"[test_ood_shift M=0] target=100, seeds=450000..499999, is_test=True\n"}
+,{"stream_name":"stdout","time":2985.785393733,"data":"  [test_ood_shift M=0] 8/100 (att=16, sr=50.0%) elapsed=108.8s ETA=1251s y_hom={'-1': 0, '0': 5, '1': 1, '2': 2, '3': 0} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":2985.927683597,"data":"  -\u003e Checkpoint saved (308 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":3101.568127568,"data":"  [test_ood_shift M=0] 16/100 (att=32, sr=50.0%) elapsed=224.6s ETA=1179s y_hom={'-1': 1, '0': 9, '1': 4, '2': 2, '3': 0} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3191.611536462,"data":"  [test_ood_shift M=0] 24/100 (att=48, sr=50.0%) elapsed=314.6s ETA=996s y_hom={'-1': 1, '0': 15, '1': 6, '2': 2, '3': 0} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3299.234453347,"data":"  [test_ood_shift M=0] 32/100 (att=64, sr=50.0%) elapsed=422.2s ETA=897s y_hom={'-1': 1, '0': 19, '1': 7, '2': 5, '3': 0} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3388.699622687,"data":"  [test_ood_shift M=0] 41/100 (att=80, sr=51.2%) elapsed=511.7s ETA=736s y_hom={'-1': 1, '0': 24, '1': 9, '2': 5, '3': 2} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3488.355460445,"data":"  [test_ood_shift M=0] 49/100 (att=96, sr=51.0%) elapsed=611.4s ETA=636s y_hom={'-1': 1, '0': 29, '1': 10, '2': 7, '3': 2} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3582.819357558,"data":"  [test_ood_shift M=0] 57/100 (att=112, sr=50.9%) elapsed=705.8s ETA=532s y_hom={'-1': 1, '0': 33, '1': 11, '2': 10, '3': 2} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3693.868029795,"data":"  [test_ood_shift M=0] 67/100 (att=128, sr=52.3%) elapsed=816.9s ETA=402s y_hom={'-1': 1, '0': 38, '1': 12, '2': 13, '3': 3} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3694.033597431,"data":"  -\u003e Checkpoint saved (367 total) -\u003e /kaggle/working/shard_4_tests.npz\n"}
+,{"stream_name":"stdout","time":3787.774989954,"data":"  [test_ood_shift M=0] 74/100 (att=144, sr=51.4%) elapsed=910.8s ETA=320s y_hom={'-1': 1, '0': 42, '1': 12, '2': 16, '3': 3} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3883.544262826,"data":"  [test_ood_shift M=0] 83/100 (att=160, sr=51.9%) elapsed=1006.6s ETA=206s y_hom={'-1': 1, '0': 46, '1': 13, '2': 18, '3': 5} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":3992.825912019,"data":"  [test_ood_shift M=0] 90/100 (att=176, sr=51.1%) elapsed=1115.8s ETA=124s y_hom={'-1': 1, '0': 50, '1': 15, '2': 18, '3': 6} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":4121.013230853,"data":"  [test_ood_shift M=0] 100/100 (att=192, sr=52.1%) elapsed=1244.0s ETA=0s y_hom={'-1': 1, '0': 53, '1': 20, '2': 18, '3': 8} maxCT=0.00e+00\n"}
+,{"stream_name":"stdout","time":4121.204561112,"data":"\n"}
+,{"stream_name":"stdout","time":4121.204589222,"data":"=== DONE shard_4_tests: 400 records in 4112.1s -\u003e /kaggle/working/shard_4_tests.npz ===\n"}
+,{"stream_name":"stderr","time":4124.535097584,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4124.535130629,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4124.986309835,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4124.986343918,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4126.445413215,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4128.634355195,"data":"[NbConvertApp] Writing 788698 bytes to __results__.html\n"}
+]

@@ -1,0 +1,20 @@
+{
+    "competition_sources":  [
+
+                            ],
+    "id":  "romanbenzler/stage1-ct-stl-scvx-shard1-m4",
+    "enable_gpu":  false,
+    "kernel_type":  "script",
+    "kernel_sources":  [
+
+                       ],
+    "dataset_sources":  [
+
+                        ],
+    "enable_tpu":  false,
+    "is_private":  true,
+    "enable_internet":  true,
+    "language":  "python",
+    "title":  "Stage1 CT-STL-SCvx Shard1 M4",
+    "code_file":  "shard_1_m4.py"
+}

@@ -1,0 +1,1073 @@
+{
+  "total_records": 4100,
+  "duplicate_seed_count": 0,
+  "duplicate_seeds_sample": [],
+  "system": {
+    "os": "Linux 6.18.67+ (x86_64)",
+    "python": "3.13.18",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_count": 4,
+    "ram_gb": 31.35,
+    "primary_solver": "qoco",
+    "fallback_solver": "clarabel",
+    "dual_warm_start": false,
+    "blas_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "packages": {
+      "qoco_pip_ok": true,
+      "numpy_version": "2.1.3",
+      "scipy_version": "1.16.3",
+      "qoco_version": "0.3.2",
+      "clarabel_version": "0.11.1"
+    },
+    "is_kaggle": true
+  },
+  "physics": {
+    "state_dim": 13,
+    "ctrl_dim": 6,
+    "N": 21,
+    "B_CT_MARGIN": 0.02,
+    "B_CT_TOL": 0.0001,
+    "B_N_ORB": 0.14,
+    "B_S_J2": 0.065,
+    "B_J_BASE": [
+      0.45,
+      0.5,
+      0.35
+    ],
+    "B_A_MAX": 0.55,
+    "B_TAU_MAX": 0.25,
+    "B_W_MAX": 1.2,
+    "B_STL_K0": 7,
+    "B_STL_K1": 13,
+    "c_final": 0.004,
+    "homotopy_classes": {
+      "R0": {
+        "c0": 0.004,
+        "gamma": 1.0,
+        "schedule": [
+          0.004
+        ]
+      },
+      "R1": {
+        "c0": 0.06,
+        "gamma": 0.42,
+        "schedule": [
+          0.06,
+          0.025199999999999997,
+          0.010583999999999998,
+          0.004445279999999999,
+          0.004
+        ]
+      },
+      "R2": {
+        "c0": 0.22,
+        "gamma": 0.48,
+        "schedule": [
+          0.22,
+          0.1056,
+          0.050688,
+          0.024330239999999996,
+          0.011678515199999998,
+          0.0056056872959999995,
+          0.004
+        ]
+      },
+      "R3": {
+        "c0": 0.55,
+        "gamma": 0.54,
+        "schedule": [
+          0.55,
+          0.29700000000000004,
+          0.16038000000000002,
+          0.08660520000000002,
+          0.046766808000000014,
+          0.025254076320000013,
+          0.013637201212800007,
+          0.007364088654912004,
+          0.004
+        ]
+      }
+    },
+    "dop853_rtol": 1e-09,
+    "dop853_atol": 1e-11,
+    "dop853_min_points": 2001,
+    "warmstart_noise_sigma": 0.15,
+    "warmstart_boundary_cross_prob": 0.15,
+    "dual_warm_start": false
+  },
+  "shard_metas": {
+    "shard_1_m4": {
+      "system": {
+        "os": "Linux 6.18.67+ (x86_64)",
+        "python": "3.13.18",
+        "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+        "cpu_count": 4,
+        "ram_gb": 31.35,
+        "primary_solver": "qoco",
+        "fallback_solver": "clarabel",
+        "dual_warm_start": false,
+        "blas_threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "packages": {
+          "qoco_pip_ok": true,
+          "numpy_version": "2.1.3",
+          "scipy_version": "1.16.3",
+          "qoco_version": "0.3.2",
+          "clarabel_version": "0.11.1"
+        },
+        "is_kaggle": true
+      },
+      "total_records": 1200,
+      "total_wall_s": 7892.65,
+      "tasks": [
+        {
+          "split": "train",
+          "forced_M": 4,
+          "target": 1000,
+          "kept": 1000,
+          "solved_actual": 1000,
+          "attempted": 1300,
+          "solve_rate_pct": 76.92,
+          "wall_s": 6578.06,
+          "y_hom_dist": {
+            "-1": 29,
+            "0": 525,
+            "1": 224,
+            "2": 140,
+            "3": 82
+          },
+          "max_ct_viol_star": 9.316e-05
+        },
+        {
+          "split": "val",
+          "forced_M": 4,
+          "target": 200,
+          "kept": 200,
+          "solved_actual": 201,
+          "attempted": 264,
+          "solve_rate_pct": 76.14,
+          "wall_s": 1313.77,
+          "y_hom_dist": {
+            "-1": 1,
+            "0": 95,
+            "1": 48,
+            "2": 35,
+            "3": 21
+          },
+          "max_ct_viol_star": 3.344e-05
+        }
+      ]
+    },
+    "shard_2_m5": {
+      "system": {
+        "os": "Linux 6.18.67+ (x86_64)",
+        "python": "3.13.18",
+        "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+        "cpu_count": 4,
+        "ram_gb": 31.35,
+        "primary_solver": "qoco",
+        "fallback_solver": "clarabel",
+        "dual_warm_start": false,
+        "blas_threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "packages": {
+          "qoco_pip_ok": true,
+          "numpy_version": "2.1.3",
+          "scipy_version": "1.16.3",
+          "qoco_version": "0.3.2",
+          "clarabel_version": "0.11.1"
+        },
+        "is_kaggle": true
+      },
+      "total_records": 1200,
+      "total_wall_s": 8713.87,
+      "tasks": [
+        {
+          "split": "train",
+          "forced_M": 5,
+          "target": 1000,
+          "kept": 1000,
+          "solved_actual": 1002,
+          "attempted": 1293,
+          "solve_rate_pct": 77.49,
+          "wall_s": 7193.14,
+          "y_hom_dist": {
+            "-1": 21,
+            "0": 491,
+            "1": 258,
+            "2": 154,
+            "3": 76
+          },
+          "max_ct_viol_star": 6.123e-05
+        },
+        {
+          "split": "val",
+          "forced_M": 5,
+          "target": 200,
+          "kept": 200,
+          "solved_actual": 201,
+          "attempted": 265,
+          "solve_rate_pct": 75.85,
+          "wall_s": 1519.72,
+          "y_hom_dist": {
+            "-1": 2,
+            "0": 96,
+            "1": 53,
+            "2": 31,
+            "3": 18
+          },
+          "max_ct_viol_star": 1.419e-06
+        }
+      ]
+    },
+    "shard_3_m6": {
+      "system": {
+        "os": "Linux 6.18.67+ (x86_64)",
+        "python": "3.13.18",
+        "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+        "cpu_count": 4,
+        "ram_gb": 31.35,
+        "primary_solver": "qoco",
+        "fallback_solver": "clarabel",
+        "dual_warm_start": false,
+        "blas_threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "packages": {
+          "qoco_pip_ok": true,
+          "numpy_version": "2.1.3",
+          "scipy_version": "1.16.3",
+          "qoco_version": "0.3.2",
+          "clarabel_version": "0.11.1"
+        },
+        "is_kaggle": true
+      },
+      "total_records": 1200,
+      "total_wall_s": 13026.92,
+      "tasks": [
+        {
+          "split": "train",
+          "forced_M": 6,
+          "target": 1000,
+          "kept": 1000,
+          "solved_actual": 1001,
+          "attempted": 1568,
+          "solve_rate_pct": 63.84,
+          "wall_s": 10819.73,
+          "y_hom_dist": {
+            "-1": 23,
+            "0": 419,
+            "1": 269,
+            "2": 167,
+            "3": 122
+          },
+          "max_ct_viol_star": 9.757e-05
+        },
+        {
+          "split": "val",
+          "forced_M": 6,
+          "target": 200,
+          "kept": 200,
+          "solved_actual": 202,
+          "attempted": 319,
+          "solve_rate_pct": 63.32,
+          "wall_s": 2205.81,
+          "y_hom_dist": {
+            "-1": 3,
+            "0": 89,
+            "1": 63,
+            "2": 25,
+            "3": 20
+          },
+          "max_ct_viol_star": 4.074e-05
+        }
+      ]
+    },
+    "shard_4_tests": {
+      "system": {
+        "os": "Linux 6.18.67+ (x86_64)",
+        "python": "3.13.18",
+        "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+        "cpu_count": 4,
+        "ram_gb": 31.35,
+        "primary_solver": "qoco",
+        "fallback_solver": "clarabel",
+        "dual_warm_start": false,
+        "blas_threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "packages": {
+          "qoco_pip_ok": true,
+          "numpy_version": "2.1.3",
+          "scipy_version": "1.16.3",
+          "qoco_version": "0.3.2",
+          "clarabel_version": "0.11.1"
+        },
+        "is_kaggle": true
+      },
+      "total_records": 400,
+      "total_wall_s": 4112.1,
+      "tasks": [
+        {
+          "split": "test_id",
+          "forced_M": 4,
+          "target": 100,
+          "kept": 100,
+          "solved_actual": 100,
+          "attempted": 121,
+          "solve_rate_pct": 82.64,
+          "wall_s": 700.02,
+          "y_hom_dist": {
+            "-1": 2,
+            "0": 54,
+            "1": 20,
+            "2": 14,
+            "3": 10
+          },
+          "max_ct_viol_star": 0.0
+        },
+        {
+          "split": "test_id",
+          "forced_M": 5,
+          "target": 100,
+          "kept": 100,
+          "solved_actual": 101,
+          "attempted": 132,
+          "solve_rate_pct": 76.52,
+          "wall_s": 949.22,
+          "y_hom_dist": {
+            "-1": 1,
+            "0": 49,
+            "1": 31,
+            "2": 10,
+            "3": 9
+          },
+          "max_ct_viol_star": 6.471e-05
+        },
+        {
+          "split": "test_id",
+          "forced_M": 6,
+          "target": 100,
+          "kept": 100,
+          "solved_actual": 101,
+          "attempted": 136,
+          "solve_rate_pct": 74.26,
+          "wall_s": 1218.38,
+          "y_hom_dist": {
+            "-1": 6,
+            "0": 38,
+            "1": 27,
+            "2": 9,
+            "3": 20
+          },
+          "max_ct_viol_star": 0.0
+        },
+        {
+          "split": "test_ood_shift",
+          "forced_M": 0,
+          "target": 100,
+          "kept": 100,
+          "solved_actual": 100,
+          "attempted": 192,
+          "solve_rate_pct": 52.08,
+          "wall_s": 1244.03,
+          "y_hom_dist": {
+            "-1": 1,
+            "0": 53,
+            "1": 20,
+            "2": 18,
+            "3": 8
+          },
+          "max_ct_viol_star": 0.0
+        }
+      ]
+    },
+    "shard_5_m8": {
+      "system": {
+        "os": "Linux 6.18.67+ (x86_64)",
+        "python": "3.13.18",
+        "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+        "cpu_count": 4,
+        "ram_gb": 31.35,
+        "primary_solver": "qoco",
+        "fallback_solver": "clarabel",
+        "dual_warm_start": false,
+        "blas_threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "packages": {
+          "qoco_pip_ok": true,
+          "numpy_version": "2.1.3",
+          "scipy_version": "1.16.3",
+          "qoco_version": "0.3.2",
+          "clarabel_version": "0.11.1"
+        },
+        "is_kaggle": true
+      },
+      "total_records": 100,
+      "total_wall_s": 1952.12,
+      "tasks": [
+        {
+          "split": "test_ood_m8",
+          "forced_M": 8,
+          "target": 100,
+          "kept": 100,
+          "solved_actual": 101,
+          "attempted": 132,
+          "solve_rate_pct": 76.52,
+          "wall_s": 1952.05,
+          "y_hom_dist": {
+            "-1": 4,
+            "0": 35,
+            "1": 28,
+            "2": 21,
+            "3": 12
+          },
+          "max_ct_viol_star": 8.999e-05
+        }
+      ]
+    }
+  },
+  "splits": {
+    "train": {
+      "n": 3000,
+      "M_values": [
+        4,
+        5,
+        6
+      ],
+      "nan_inf_keys": [],
+      "max_q_norm_err": 5.96e-08,
+      "min_q_dot": 0.9602,
+      "n_q_flip": 0,
+      "max_ct_viol_star": 9.757e-05,
+      "n_ct_bad": 0,
+      "valid_y_hom_pct": 97.57,
+      "y_hom_dist": {
+        "-1": 73,
+        "0": 1435,
+        "1": 751,
+        "2": 461,
+        "3": 280
+      },
+      "hom_conv_counts": [
+        2363,
+        2428,
+        2464,
+        2701
+      ],
+      "hom_conv_pct": [
+        78.77,
+        80.93,
+        82.13,
+        90.03
+      ],
+      "overlap_both": [
+        [
+          2363,
+          2148,
+          2107,
+          2203
+        ],
+        [
+          2148,
+          2428,
+          2170,
+          2264
+        ],
+        [
+          2107,
+          2170,
+          2464,
+          2343
+        ],
+        [
+          2203,
+          2264,
+          2343,
+          2701
+        ]
+      ],
+      "rescue_j_over_i": [
+        [
+          0,
+          280,
+          357,
+          498
+        ],
+        [
+          215,
+          0,
+          294,
+          437
+        ],
+        [
+          256,
+          258,
+          0,
+          358
+        ],
+        [
+          160,
+          164,
+          121,
+          0
+        ]
+      ],
+      "by_M": {
+        "4": {
+          "n": 1000,
+          "y_hom_dist": {
+            "-1": 29,
+            "0": 525,
+            "1": 224,
+            "2": 140,
+            "3": 82
+          },
+          "r0_conv_pct": 78.6,
+          "any_conv_pct": 97.1
+        },
+        "5": {
+          "n": 1000,
+          "y_hom_dist": {
+            "-1": 21,
+            "0": 491,
+            "1": 258,
+            "2": 154,
+            "3": 76
+          },
+          "r0_conv_pct": 85.3,
+          "any_conv_pct": 97.9
+        },
+        "6": {
+          "n": 1000,
+          "y_hom_dist": {
+            "-1": 23,
+            "0": 419,
+            "1": 269,
+            "2": 167,
+            "3": 122
+          },
+          "r0_conv_pct": 72.4,
+          "any_conv_pct": 97.7
+        }
+      },
+      "v0_seq": null,
+      "file_size_mb": 23.15
+    },
+    "val": {
+      "n": 600,
+      "M_values": [
+        4,
+        5,
+        6
+      ],
+      "nan_inf_keys": [],
+      "max_q_norm_err": 5.96e-08,
+      "min_q_dot": 0.9753,
+      "n_q_flip": 0,
+      "max_ct_viol_star": 4.074e-05,
+      "n_ct_bad": 0,
+      "valid_y_hom_pct": 99.0,
+      "y_hom_dist": {
+        "-1": 6,
+        "0": 280,
+        "1": 164,
+        "2": 91,
+        "3": 59
+      },
+      "hom_conv_counts": [
+        468,
+        503,
+        491,
+        545
+      ],
+      "hom_conv_pct": [
+        78.0,
+        83.83,
+        81.83,
+        90.83
+      ],
+      "overlap_both": [
+        [
+          468,
+          430,
+          411,
+          432
+        ],
+        [
+          430,
+          503,
+          437,
+          463
+        ],
+        [
+          411,
+          437,
+          491,
+          472
+        ],
+        [
+          432,
+          463,
+          472,
+          545
+        ]
+      ],
+      "rescue_j_over_i": [
+        [
+          0,
+          73,
+          80,
+          113
+        ],
+        [
+          38,
+          0,
+          54,
+          82
+        ],
+        [
+          57,
+          66,
+          0,
+          73
+        ],
+        [
+          36,
+          40,
+          19,
+          0
+        ]
+      ],
+      "by_M": {
+        "4": {
+          "n": 200,
+          "y_hom_dist": {
+            "-1": 1,
+            "0": 95,
+            "1": 48,
+            "2": 35,
+            "3": 21
+          },
+          "r0_conv_pct": 76.0,
+          "any_conv_pct": 99.5
+        },
+        "5": {
+          "n": 200,
+          "y_hom_dist": {
+            "-1": 2,
+            "0": 96,
+            "1": 53,
+            "2": 31,
+            "3": 18
+          },
+          "r0_conv_pct": 82.0,
+          "any_conv_pct": 99.0
+        },
+        "6": {
+          "n": 200,
+          "y_hom_dist": {
+            "-1": 3,
+            "0": 89,
+            "1": 63,
+            "2": 25,
+            "3": 20
+          },
+          "r0_conv_pct": 76.0,
+          "any_conv_pct": 98.5
+        }
+      },
+      "v0_seq": null,
+      "file_size_mb": 4.64
+    },
+    "test_id": {
+      "n": 300,
+      "M_values": [
+        4,
+        5,
+        6
+      ],
+      "nan_inf_keys": [],
+      "max_q_norm_err": 5.96e-08,
+      "min_q_dot": 0.9795,
+      "n_q_flip": 0,
+      "max_ct_viol_star": 6.471e-05,
+      "n_ct_bad": 0,
+      "valid_y_hom_pct": 97.0,
+      "y_hom_dist": {
+        "-1": 9,
+        "0": 141,
+        "1": 78,
+        "2": 33,
+        "3": 39
+      },
+      "hom_conv_counts": [
+        234,
+        238,
+        234,
+        258
+      ],
+      "hom_conv_pct": [
+        78.0,
+        79.33,
+        78.0,
+        86.0
+      ],
+      "overlap_both": [
+        [
+          234,
+          208,
+          201,
+          211
+        ],
+        [
+          208,
+          238,
+          208,
+          214
+        ],
+        [
+          201,
+          208,
+          234,
+          220
+        ],
+        [
+          211,
+          214,
+          220,
+          258
+        ]
+      ],
+      "rescue_j_over_i": [
+        [
+          0,
+          30,
+          33,
+          47
+        ],
+        [
+          26,
+          0,
+          26,
+          44
+        ],
+        [
+          33,
+          30,
+          0,
+          38
+        ],
+        [
+          23,
+          24,
+          14,
+          0
+        ]
+      ],
+      "by_M": {
+        "4": {
+          "n": 100,
+          "y_hom_dist": {
+            "-1": 2,
+            "0": 54,
+            "1": 20,
+            "2": 14,
+            "3": 10
+          },
+          "r0_conv_pct": 80.0,
+          "any_conv_pct": 98.0
+        },
+        "5": {
+          "n": 100,
+          "y_hom_dist": {
+            "-1": 1,
+            "0": 49,
+            "1": 31,
+            "2": 10,
+            "3": 9
+          },
+          "r0_conv_pct": 82.0,
+          "any_conv_pct": 99.0
+        },
+        "6": {
+          "n": 100,
+          "y_hom_dist": {
+            "-1": 6,
+            "0": 38,
+            "1": 27,
+            "2": 9,
+            "3": 20
+          },
+          "r0_conv_pct": 72.0,
+          "any_conv_pct": 94.0
+        }
+      },
+      "v0_seq": {
+        "conv_pct": 100.0,
+        "med_ms": 4482.1,
+        "p95_ms": 14193.9
+      },
+      "file_size_mb": 2.33
+    },
+    "test_ood_m8": {
+      "n": 100,
+      "M_values": [
+        8
+      ],
+      "nan_inf_keys": [],
+      "max_q_norm_err": 5.96e-08,
+      "min_q_dot": 0.984,
+      "n_q_flip": 0,
+      "max_ct_viol_star": 8.999e-05,
+      "n_ct_bad": 0,
+      "valid_y_hom_pct": 96.0,
+      "y_hom_dist": {
+        "-1": 4,
+        "0": 35,
+        "1": 28,
+        "2": 21,
+        "3": 12
+      },
+      "hom_conv_counts": [
+        73,
+        65,
+        74,
+        83
+      ],
+      "hom_conv_pct": [
+        73.0,
+        65.0,
+        74.0,
+        83.0
+      ],
+      "overlap_both": [
+        [
+          73,
+          54,
+          60,
+          64
+        ],
+        [
+          54,
+          65,
+          57,
+          56
+        ],
+        [
+          60,
+          57,
+          74,
+          66
+        ],
+        [
+          64,
+          56,
+          66,
+          83
+        ]
+      ],
+      "rescue_j_over_i": [
+        [
+          0,
+          11,
+          14,
+          19
+        ],
+        [
+          19,
+          0,
+          17,
+          27
+        ],
+        [
+          13,
+          8,
+          0,
+          17
+        ],
+        [
+          9,
+          9,
+          8,
+          0
+        ]
+      ],
+      "by_M": {
+        "8": {
+          "n": 100,
+          "y_hom_dist": {
+            "-1": 4,
+            "0": 35,
+            "1": 28,
+            "2": 21,
+            "3": 12
+          },
+          "r0_conv_pct": 73.0,
+          "any_conv_pct": 96.0
+        }
+      },
+      "v0_seq": {
+        "conv_pct": 100.0,
+        "med_ms": 9344.4,
+        "p95_ms": 26805.6
+      },
+      "file_size_mb": 1.23
+    },
+    "test_ood_shift": {
+      "n": 100,
+      "M_values": [
+        4,
+        5,
+        6
+      ],
+      "nan_inf_keys": [],
+      "max_q_norm_err": 5.96e-08,
+      "min_q_dot": 0.9833,
+      "n_q_flip": 0,
+      "max_ct_viol_star": 0.0,
+      "n_ct_bad": 0,
+      "valid_y_hom_pct": 99.0,
+      "y_hom_dist": {
+        "-1": 1,
+        "0": 53,
+        "1": 20,
+        "2": 18,
+        "3": 8
+      },
+      "hom_conv_counts": [
+        83,
+        88,
+        86,
+        89
+      ],
+      "hom_conv_pct": [
+        83.0,
+        88.0,
+        86.0,
+        89.0
+      ],
+      "overlap_both": [
+        [
+          83,
+          80,
+          75,
+          75
+        ],
+        [
+          80,
+          88,
+          80,
+          78
+        ],
+        [
+          75,
+          80,
+          86,
+          81
+        ],
+        [
+          75,
+          78,
+          81,
+          89
+        ]
+      ],
+      "rescue_j_over_i": [
+        [
+          0,
+          8,
+          11,
+          14
+        ],
+        [
+          3,
+          0,
+          6,
+          11
+        ],
+        [
+          8,
+          8,
+          0,
+          8
+        ],
+        [
+          8,
+          10,
+          5,
+          0
+        ]
+      ],
+      "by_M": {
+        "4": {
+          "n": 40,
+          "y_hom_dist": {
+            "-1": 0,
+            "0": 23,
+            "1": 7,
+            "2": 7,
+            "3": 3
+          },
+          "r0_conv_pct": 87.5,
+          "any_conv_pct": 100.0
+        },
+        "5": {
+          "n": 33,
+          "y_hom_dist": {
+            "-1": 0,
+            "0": 18,
+            "1": 7,
+            "2": 5,
+            "3": 3
+          },
+          "r0_conv_pct": 81.82,
+          "any_conv_pct": 100.0
+        },
+        "6": {
+          "n": 27,
+          "y_hom_dist": {
+            "-1": 1,
+            "0": 12,
+            "1": 6,
+            "2": 6,
+            "3": 2
+          },
+          "r0_conv_pct": 77.78,
+          "any_conv_pct": 96.3
+        }
+      },
+      "v0_seq": {
+        "conv_pct": 100.0,
+        "med_ms": 3947.5,
+        "p95_ms": 15186.0
+      },
+      "file_size_mb": 0.76
+    }
+  },
+  "file_sizes_mb": {
+    "train.npz": 23.15,
+    "val.npz": 4.64,
+    "test_id.npz": 2.33,
+    "test_ood_m8.npz": 1.23,
+    "test_ood_shift.npz": 0.76
+  },
+  "total_size_mb": 32.11
+}
